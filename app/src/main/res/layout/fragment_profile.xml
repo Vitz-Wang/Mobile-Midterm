@@ -1,0 +1,58 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:background="@drawable/bg_header" android:paddingHorizontal="16dp" android:paddingTop="8dp" android:paddingBottom="44dp">
+            <ImageView android:id="@+id/avatar" android:layout_width="84dp" android:layout_height="84dp" android:background="@drawable/avatar_background" android:padding="3dp" android:clipToOutline="true" android:scaleType="centerCrop" android:src="@drawable/ic_person" android:contentDescription="@string/avatar" />
+            <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center" android:textAppearance="@style/Text.Student.HeaderTitle" />
+            <TextView android:id="@+id/roleBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="@drawable/bg_role_pill" android:paddingHorizontal="12dp" android:paddingVertical="4dp" android:textColor="@color/purple" android:textSize="11sp" android:textStyle="bold" android:textAllCaps="true" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/emailPill" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_header_pill" android:paddingHorizontal="10dp" android:paddingVertical="4dp" android:textColor="@color/white" android:textSize="11.5sp" android:maxLines="1" android:ellipsize="end" />
+                <TextView android:id="@+id/phonePill" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_header_pill" android:paddingHorizontal="10dp" android:paddingVertical="4dp" android:textColor="@color/white" android:textSize="11.5sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="-24dp" android:orientation="vertical" android:background="@drawable/bg_sheet" android:padding="16dp">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                        <ImageView android:layout_width="32dp" android:layout_height="32dp" android:padding="6dp" android:background="@drawable/bg_quick_sky" android:src="@drawable/ic_person" app:tint="@color/purple" android:importantForAccessibility="no" />
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:text="Thông tin tài khoản" android:textAppearance="@style/Text.Student.CardTitle" />
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp" android:gravity="center_vertical">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Vai trò hệ thống" android:textAppearance="@style/Text.Student.Body" />
+                        <TextView android:id="@+id/rowRole" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_role_pill" android:paddingHorizontal="10dp" android:paddingVertical="3dp" android:textColor="@color/purple" android:textSize="12sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="9dp" android:gravity="center_vertical">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Email đăng nhập" android:textAppearance="@style/Text.Student.Body" />
+                        <TextView android:id="@+id/rowEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/neutral" android:textSize="13sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="9dp" android:gravity="center_vertical">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Độ tuổi &amp; Liên hệ" android:textAppearance="@style/Text.Student.Body" />
+                        <TextView android:id="@+id/rowAgePhone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/neutral" android:textSize="13sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="9dp" android:gravity="center_vertical">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Ngày tham gia" android:textAppearance="@style/Text.Student.Body" />
+                        <TextView android:id="@+id/rowCreated" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/neutral" android:textSize="13sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="9dp" android:paddingBottom="2dp" android:gravity="center_vertical">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Trạng thái" android:textAppearance="@style/Text.Student.Body" />
+                        <TextView android:id="@+id/details" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_quick_mint" android:paddingHorizontal="10dp" android:paddingVertical="3dp" android:text="● Đang hoạt động" android:textColor="@color/success" android:textSize="12sp" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:indeterminate="true" android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/changeAvatar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="@string/change_avatar" app:icon="@drawable/ic_edit" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/logout" style="@style/Widget.Student.Button.Danger" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/logout" app:icon="@drawable/ic_logout" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

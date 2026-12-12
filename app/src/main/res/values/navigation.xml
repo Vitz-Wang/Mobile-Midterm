@@ -1,0 +1,7 @@
+<resources>
+    <style name="Widget.Student.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/primary_container</item>
+        <item name="android:height">30dp</item>
+        <item name="android:width">56dp</item>
+    </style>
+</resources>

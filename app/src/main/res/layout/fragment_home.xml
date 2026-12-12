@@ -1,0 +1,90 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_header_compact" android:paddingHorizontal="16dp" android:paddingTop="8dp" android:paddingBottom="36dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@+id/avatar" android:layout_width="48dp" android:layout_height="48dp" android:scaleType="centerCrop" android:background="@drawable/avatar_background" android:src="@drawable/ic_person" android:contentDescription="@string/avatar" app:shapeAppearanceOverlay="@style/Shape.Student.Avatar" />
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:orientation="vertical">
+                    <TextView android:id="@+id/greeting" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" />
+                    <TextView android:id="@+id/role" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:background="@drawable/bg_role_pill" android:paddingHorizontal="8dp" android:paddingVertical="2dp" android:textColor="@color/purple" android:textSize="11sp" android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-22dp" android:orientation="vertical" android:background="@drawable/bg_sheet" android:padding="16dp">
+            <!-- 2x2 Stat Grid -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false">
+                <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginEnd="5dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Tổng sinh viên" android:textAppearance="@style/Text.Student.Body" />
+                            <ImageView android:layout_width="30dp" android:layout_height="30dp" android:padding="6dp" android:background="@drawable/bg_quick_mint" android:src="@drawable/ic_school" app:tint="@color/success" android:importantForAccessibility="no" />
+                        </LinearLayout>
+                        <TextView android:id="@+id/studentCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="—" android:textColor="@color/neutral" android:textSize="24sp" android:textStyle="bold" android:fontFeatureSettings="tnum" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView android:id="@+id/userCard" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="5dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                            <TextView android:id="@+id/secondLabel" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Đang học" android:textAppearance="@style/Text.Student.Body" />
+                            <ImageView android:layout_width="30dp" android:layout_height="30dp" android:padding="6dp" android:background="@drawable/bg_quick_sky" android:src="@drawable/ic_users" app:tint="@color/purple" android:importantForAccessibility="no" />
+                        </LinearLayout>
+                        <TextView android:id="@+id/userCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="—" android:textColor="@color/neutral" android:textSize="24sp" android:textStyle="bold" android:fontFeatureSettings="tnum" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal" android:baselineAligned="false">
+                <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginEnd="5dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Tổng chứng chỉ" android:textAppearance="@style/Text.Student.Body" />
+                            <ImageView android:layout_width="30dp" android:layout_height="30dp" android:padding="6dp" android:background="@drawable/bg_quick_peach" android:src="@drawable/ic_certificate" app:tint="@color/warning_ink" android:importantForAccessibility="no" />
+                        </LinearLayout>
+                        <TextView android:id="@+id/certificateCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="—" android:textColor="@color/neutral" android:textSize="24sp" android:textStyle="bold" android:fontFeatureSettings="tnum" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="5dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Đang học" android:textAppearance="@style/Text.Student.Body" />
+                            <ImageView android:layout_width="30dp" android:layout_height="30dp" android:padding="6dp" android:background="@drawable/bg_quick_lavender" android:src="@drawable/ic_person" app:tint="@color/purple" android:importantForAccessibility="no" />
+                        </LinearLayout>
+                        <TextView android:id="@+id/studyingCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="—" android:textColor="@color/neutral" android:textSize="24sp" android:textStyle="bold" android:fontFeatureSettings="tnum" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Quick Actions -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Thao tác nhanh" android:textAppearance="@style/Text.Student.ScreenTitle" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/refresh" style="@style/Widget.Student.Button.Small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Làm mới" app:icon="@drawable/ic_refresh" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal" android:baselineAligned="false">
+                <LinearLayout android:id="@+id/addStudent" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:paddingVertical="6dp" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/bg_quick_primary" android:src="@drawable/ic_add" app:tint="@color/white" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Thêm SV" android:textColor="@color/neutral" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/openStudents" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:paddingVertical="6dp" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/bg_quick_sky" android:src="@drawable/ic_list" app:tint="@color/purple" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Danh sách" android:textColor="@color/neutral" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/quickSecondary" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:paddingVertical="6dp" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/bg_quick_peach" android:src="@drawable/ic_people" app:tint="@color/warning_ink" android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/quickSecondaryLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Tài khoản" android:textColor="@color/neutral" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/transfer" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:paddingVertical="6dp" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/bg_quick_lavender" android:src="@drawable/ic_transfer" app:tint="@color/purple" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Xuất/Nhập" android:textColor="@color/neutral" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Recent Students -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Hồ sơ mới nhất" android:textAppearance="@style/Text.Student.ScreenTitle" />
+            <TextView android:id="@+id/state" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textAppearance="@style/Text.Student.Body" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+            <LinearLayout android:id="@+id/recent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="vertical" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

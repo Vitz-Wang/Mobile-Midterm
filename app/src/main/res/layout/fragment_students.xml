@@ -1,0 +1,30 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_header_compact" android:paddingHorizontal="16dp" android:paddingTop="6dp" android:paddingBottom="36dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Danh sách sinh viên" android:textAppearance="@style/Text.Student.HeaderTitle" />
+            <TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textAppearance="@style/Text.Student.HeaderBody" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="-22dp" android:orientation="vertical" android:background="@drawable/bg_sheet" android:paddingHorizontal="16dp" android:paddingTop="14dp">
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/search_students" app:startIconDrawable="@drawable/ic_search" app:startIconTint="@color/text_secondary" app:endIconMode="clear_text">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:maxLength="100" android:maxLines="1" android:paddingVertical="12dp" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical">
+                <HorizontalScrollView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:scrollbars="none">
+                    <com.google.android.material.chip.ChipGroup android:id="@+id/filters" android:layout_width="wrap_content" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true" app:singleLine="true" app:chipSpacingHorizontal="6dp">
+                        <com.google.android.material.chip.Chip android:id="@+id/filterAll" style="@style/Widget.Student.Chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/all" android:checked="true" />
+                        <com.google.android.material.chip.Chip android:id="@+id/filterStudying" style="@style/Widget.Student.Chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/studying" />
+                        <com.google.android.material.chip.Chip android:id="@+id/filterGraduated" style="@style/Widget.Student.Chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/graduated" />
+                        <com.google.android.material.chip.Chip android:id="@+id/filterPaused" style="@style/Widget.Student.Chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/paused" />
+                    </com.google.android.material.chip.ChipGroup>
+                </HorizontalScrollView>
+                <com.google.android.material.button.MaterialButton android:id="@+id/advancedFilter" style="@style/Widget.Student.Button.Small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="@string/filter" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/sort" style="@style/Widget.Student.Button.Small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="@string/sort" app:icon="@drawable/ic_sort" />
+            </LinearLayout>
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" />
+            <TextView android:id="@+id/state" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="12dp" android:textAppearance="@style/Text.Student.Body" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/retry" style="@style/Widget.Student.Button.Outlined" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/retry" android:visibility="gone" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:paddingTop="4dp" android:paddingBottom="80dp" android:clipToPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@+id/add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|end" android:layout_margin="16dp" android:text="Thêm mới" android:textColor="@color/white" android:textAllCaps="false" android:textSize="13.5sp" android:textStyle="bold" app:icon="@drawable/ic_add" app:iconTint="@color/white" app:backgroundTint="@color/primary" app:elevation="4dp" />
+</FrameLayout>

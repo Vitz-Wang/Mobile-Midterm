@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_header_compact" android:paddingHorizontal="16dp" android:paddingTop="6dp" android:paddingBottom="36dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tài khoản hệ thống" android:textAppearance="@style/Text.Student.HeaderTitle" />
+        <TextView android:id="@+id/state" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textAppearance="@style/Text.Student.HeaderBody" android:accessibilityLiveRegion="polite" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="-22dp" android:orientation="vertical" android:background="@drawable/bg_sheet" android:paddingHorizontal="16dp" android:paddingTop="14dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/add" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thêm tài khoản mới" app:icon="@drawable/ic_add" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/retry" style="@style/Widget.Student.Button.Outlined" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/retry" android:visibility="gone" />
+        <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:indeterminate="true" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:paddingTop="12dp" android:clipToPadding="false" />
+    </LinearLayout>
+</LinearLayout>
